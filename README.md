@@ -1,6 +1,6 @@
-# myapp
+# Practice app
 
-A new Flutter project.
+A practice Flutter project with FutureProvider.
 
 ## Getting Started
 
